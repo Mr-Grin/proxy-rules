@@ -1,6 +1,6 @@
 # NAME: ChinaMerged
 # GENERATED-BY: proxy-rules/scripts/build_rules.py
-# UPDATED: 2026-11-27T03:43:33.891212+00:00
+# UPDATED: 2026-12-01T10:06:28.123164+00:00
 # SOURCES:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/China/China.list
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/China/China_Domain.list
@@ -14,9 +14,9 @@
 # DOMAIN-KEYWORD: 14
 # USER-AGENT: 51
 # IP-ASN: 5231
-# IP-CIDR: 8290
+# IP-CIDR: 8279
 # IP-CIDR6: 4283
-# TOTAL: 128481
+# TOTAL: 128470
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn
@@ -5340,7 +5340,6 @@ payload:
   - IP-CIDR,5.154.156.54/31
   - IP-CIDR,5.181.219.0/24
   - IP-CIDR,5.181.224.0/23
-  - IP-CIDR,8.39.54.0/23
   - IP-CIDR,8.128.0.0/10
   - IP-CIDR,8.208.0.0/12
   - IP-CIDR,10.255.128.136/32
@@ -10035,15 +10034,11 @@ payload:
   - IP-CIDR,134.75.107.10/31
   - IP-CIDR,134.75.107.14/31
   - IP-CIDR,134.175.0.0/16
-  - IP-CIDR,135.84.80.0/22
   - IP-CIDR,135.84.255.0/24
   - IP-CIDR,135.159.208.0/20
   - IP-CIDR,135.244.80.0/20
   - IP-CIDR,136.0.131.0/24
   - IP-CIDR,136.0.133.0/24
-  - IP-CIDR,136.143.176.0/23
-  - IP-CIDR,136.143.186.0/23
-  - IP-CIDR,136.143.188.0/22
   - IP-CIDR,136.175.177.145/32
   - IP-CIDR,137.59.59.0/24
   - IP-CIDR,137.59.88.0/22
@@ -10605,10 +10600,6 @@ payload:
   - IP-CIDR,165.154.128.0/18
   - IP-CIDR,165.154.192.0/19
   - IP-CIDR,165.156.30.0/24
-  - IP-CIDR,165.173.128.0/23
-  - IP-CIDR,165.173.174.0/23
-  - IP-CIDR,165.173.179.0/24
-  - IP-CIDR,165.173.180.0/22
   - IP-CIDR,166.111.0.0/16
   - IP-CIDR,166.118.227.88/32
   - IP-CIDR,167.139.0.0/16
@@ -10927,7 +10918,6 @@ payload:
   - IP-CIDR,199.3.210.0/25
   - IP-CIDR,199.7.72.0/24
   - IP-CIDR,199.65.192.0/21
-  - IP-CIDR,199.67.64.0/23
   - IP-CIDR,199.182.239.0/24
   - IP-CIDR,199.212.57.0/24
   - IP-CIDR,199.244.144.0/24
@@ -12424,7 +12414,6 @@ payload:
   - IP-CIDR,204.77.130.0/24
   - IP-CIDR,204.79.135.24/32
   - IP-CIDR,204.114.176.0/23
-  - IP-CIDR,204.141.42.0/23
   - IP-CIDR,204.217.160.0/23
   - IP-CIDR,204.217.163.0/24
   - IP-CIDR,205.168.23.120/29
