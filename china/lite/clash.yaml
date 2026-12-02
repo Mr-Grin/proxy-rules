@@ -1,6 +1,6 @@
 # NAME: ChinaMergedLite
 # GENERATED-BY: proxy-rules/scripts/build_rules.py
-# UPDATED: 2026-12-01T10:06:29.448612+00:00
+# UPDATED: 2026-12-02T16:57:44.278489+00:00
 # SOURCES:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/China/China.list
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/China/China_Domain.list
@@ -12,9 +12,9 @@
 # DOMAIN-KEYWORD: 9
 # USER-AGENT: 28
 # IP-ASN: 5231
-# IP-CIDR: 7526
+# IP-CIDR: 7527
 # IP-CIDR6: 4265
-# TOTAL: 20750
+# TOTAL: 20751
 payload:
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn
@@ -9468,6 +9468,7 @@ payload:
   - IP-CIDR,107.168.4.0/23
   - IP-CIDR,107.176.0.0/15
   - IP-CIDR,107.190.229.0/24
+  - IP-CIDR,108.165.28.0/22
   - IP-CIDR,109.71.4.0/24
   - IP-CIDR,109.118.6.20/32
   - IP-CIDR,109.118.6.23/32
