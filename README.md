@@ -138,9 +138,9 @@ rules:
 | DOMAIN-KEYWORD | 14 |
 | USER-AGENT | 51 |
 | IP-ASN | 5,231 |
-| IP-CIDR (v4) | 8,280 |
+| IP-CIDR (v4) | 8,276 |
 | IP-CIDR6 (v6) | 4,283 |
-| **TOTAL** | **128,471** |
+| **TOTAL** | **128,467** |
 
 <!-- RULE-STATS:END -->
 
@@ -155,9 +155,9 @@ rules:
 | DOMAIN-KEYWORD | 9 |
 | USER-AGENT | 28 |
 | IP-ASN | 5,231 |
-| IP-CIDR (v4) | 7,527 |
+| IP-CIDR (v4) | 7,523 |
 | IP-CIDR6 (v6) | 4,265 |
-| **TOTAL** | **20,751** |
+| **TOTAL** | **20,747** |
 
 <!-- RULE-STATS-LITE:END -->
 
