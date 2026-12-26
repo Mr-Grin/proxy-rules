@@ -1,6 +1,6 @@
 # NAME: ChinaMergedLite
 # GENERATED-BY: proxy-rules/scripts/build_rules.py
-# UPDATED: 2026-12-23T01:36:33.862990+00:00
+# UPDATED: 2026-12-26T01:30:36.781087+00:00
 # SOURCES:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/China/China.list
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/China/China_Domain.list
@@ -12,9 +12,9 @@
 # DOMAIN-KEYWORD: 9
 # USER-AGENT: 28
 # IP-ASN: 5231
-# IP-CIDR: 7527
+# IP-CIDR: 7531
 # IP-CIDR6: 4265
-# TOTAL: 20751
+# TOTAL: 20755
 
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
@@ -5667,6 +5667,7 @@ IP-CIDR,23.236.210.48/28,no-resolve
 IP-CIDR,23.247.128.0/24,no-resolve
 IP-CIDR,23.247.130.0/24,no-resolve
 IP-CIDR,23.254.87.144/28,no-resolve
+IP-CIDR,27.0.80.0/21,no-resolve
 IP-CIDR,27.0.128.0/21,no-resolve
 IP-CIDR,27.0.160.0/21,no-resolve
 IP-CIDR,27.0.188.0/22,no-resolve
@@ -10690,6 +10691,7 @@ IP-CIDR,160.202.210.0/23,no-resolve
 IP-CIDR,160.202.212.0/22,no-resolve
 IP-CIDR,160.202.216.0/21,no-resolve
 IP-CIDR,160.202.224.0/19,no-resolve
+IP-CIDR,160.222.168.0/21,no-resolve
 IP-CIDR,160.236.78.0/23,no-resolve
 IP-CIDR,160.236.148.0/23,no-resolve
 IP-CIDR,160.236.162.0/23,no-resolve
@@ -11389,6 +11391,7 @@ IP-CIDR,202.65.196.160/27,no-resolve
 IP-CIDR,202.66.143.225/32,no-resolve
 IP-CIDR,202.66.168.0/22,no-resolve
 IP-CIDR,202.67.0.0/22,no-resolve
+IP-CIDR,202.68.96.0/21,no-resolve
 IP-CIDR,202.69.4.0/22,no-resolve
 IP-CIDR,202.69.16.0/20,no-resolve
 IP-CIDR,202.70.0.0/19,no-resolve
@@ -12615,6 +12618,7 @@ IP-CIDR,203.215.232.0/21,no-resolve
 IP-CIDR,203.217.164.0/22,no-resolve
 IP-CIDR,203.223.0.0/20,no-resolve
 IP-CIDR,203.223.16.0/21,no-resolve
+IP-CIDR,204.10.96.0/21,no-resolve
 IP-CIDR,204.44.111.103/32,no-resolve
 IP-CIDR,204.52.191.0/24,no-resolve
 IP-CIDR,204.55.160.0/24,no-resolve
