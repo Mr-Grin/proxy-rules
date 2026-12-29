@@ -3,8 +3,12 @@
 and global), each rendered into Shadowrocket, Surge, Loon, QuantumultX, and Clash
 formats."""
 import datetime
+import functools
+import http.client
 import ipaddress
 import os
+import time
+import urllib.error
 import urllib.request
 from typing import NamedTuple
 
@@ -73,13 +77,31 @@ GLOBAL_SOURCES = [
 
 MARK = object()
 
+FETCH_ATTEMPTS = 5
+RETRY_STATUSES = {429, 500, 502, 503, 504}
 
+
+# Cached because the lite variant's sources are a subset of the full variant's:
+# each URL is downloaded once per run, and both variants see the same copy.
+@functools.cache
 def fetch(url: str) -> str:
     # raw.githubusercontent.com throttles Python's default urllib User-Agent
     # (HTTP 429) much more aggressively than a normal browser UA.
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8")
+    for attempt in range(1, FETCH_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read().decode("utf-8")
+        except (OSError, http.client.HTTPException) as e:
+            # HTTPError is an OSError too; permanent ones (e.g. 404) fail at once.
+            permanent = isinstance(e, urllib.error.HTTPError) and e.code not in RETRY_STATUSES
+            if permanent or attempt == FETCH_ATTEMPTS:
+                # Abort rather than skip the source: a build without it would
+                # publish a ruleset with rules silently missing.
+                raise RuntimeError(f"failed to fetch {url} (attempt {attempt}/{FETCH_ATTEMPTS}): {e}") from e
+            delay = 2 ** attempt
+            print(f"fetch {url} failed ({e}), retrying in {delay}s", flush=True)
+            time.sleep(delay)
 
 
 def insert_suffix(trie: dict, domain: str) -> None:
